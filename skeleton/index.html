@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TODO 1: <title> 안에 "이름 - 자기소개" 형태로 본인의 이름을 넣어보세요 -->
+    <title>이름 - 자기소개</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ① 헤더: 이름 + 한 줄 소개 -->
+    <header class="site-header" id="top">
+        <!-- TODO 2: 이모지를 본인이 좋아하는 다른 이모지로 바꿔보세요 (예: 😎, 🐱, ⭐) -->
+        <div class="profile-photo">🙂</div>
+
+        <!-- TODO 3: 본인의 이름을 입력하세요 -->
+        <h1 class="name">이름을 입력하세요</h1>
+
+        <!-- TODO 4: 나를 표현하는 한 줄 소개를 작성하세요 -->
+        <p class="tagline">한 줄 소개를 입력하세요</p>
+
+        <nav class="nav">
+            <a href="#about">소개</a>
+            <a href="#interests">관심분야</a>
+            <a href="#portfolio">활동 이력</a>
+            <a href="#contact">연락처</a>
+        </nav>
+    </header>
+
+    <!-- ② 소개: 학년 / 관심사 / 특기 -->
+    <section id="about" class="section about">
+        <h2>소개</h2>
+        <!-- TODO 5: 아래 li 3개의 내용을 본인의 학년 / 관심사 / 특기로 바꿔보세요 -->
+        <ul class="about-list">
+            <li><span class="label">학년</span> 학년을 입력하세요</li>
+            <li><span class="label">관심사</span> 관심사를 입력하세요</li>
+            <li><span class="label">특기</span> 특기를 입력하세요</li>
+        </ul>
+    </section>
+
+    <!-- ③ 관심분야: 아이콘(이모지) + 텍스트 카드 -->
+    <section id="interests" class="section interests">
+        <h2>관심분야</h2>
+        <!--
+            TODO 6: 아래 카드 4개를 본인의 관심분야로 바꿔보세요.
+            - icon 안의 이모지를 원하는 것으로 교체하세요.
+            - p 태그 안의 글자를 관심분야 이름으로 교체하세요.
+            - 카드를 더 추가하고 싶다면 <div class="card">...</div> 통째로 복사해서 붙여넣으세요.
+        -->
+        <div class="card-grid">
+            <div class="card">
+                <span class="icon">🎨</span>
+                <p>관심분야 1</p>
+            </div>
+            <div class="card">
+                <span class="icon">💻</span>
+                <p>관심분야 2</p>
+            </div>
+            <div class="card">
+                <span class="icon">📷</span>
+                <p>관심분야 3</p>
+            </div>
+            <div class="card">
+                <span class="icon">🎮</span>
+                <p>관심분야 4</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ④ 포트폴리오 / 활동 이력 -->
+    <section id="portfolio" class="section portfolio">
+        <h2>활동 이력</h2>
+        <!--
+            TODO 7: 아래 활동 이력을 본인의 실제(또는 계획) 활동으로 바꿔보세요.
+            - date 에는 "YYYY.MM" 형식으로 날짜를 입력하세요.
+            - content 에는 활동 내용을 입력하세요.
+        -->
+        <ul class="timeline">
+            <li>
+                <span class="date">YYYY.MM</span>
+                <span class="content">활동 내용을 입력하세요</span>
+            </li>
+            <li>
+                <span class="date">YYYY.MM</span>
+                <span class="content">활동 내용을 입력하세요</span>
+            </li>
+            <li>
+                <span class="date">YYYY.MM</span>
+                <span class="content">활동 내용을 입력하세요</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- ⑤ 푸터: 연락처 -->
+    <footer id="contact" class="site-footer">
+        <!-- TODO 8: 본인의 연락 수단으로 바꿔보세요 (이메일, SNS 등) -->
+        <p>📧 email@example.com</p>
+        <p>📸 @my_insta_id</p>
+        <p>&copy; <span id="year"></span> 이름. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

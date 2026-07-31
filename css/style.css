@@ -1,0 +1,186 @@
+/* ==========================================================================
+   style.css - 자기소개 웹페이지 스타일시트 (완성본)
+   ==========================================================================
+
+   [목차 - Ctrl+F 로 원하는 번호를 검색해서 이동하세요]
+     0. 커스터마이징 변수 (색상 / 글꼴) ---- 여기만 바꿔도 분위기가 확 바뀝니다!
+     1. 공통 설정 (Reset & 기본값)
+     2. 헤더 (Header)
+     3. 소개 섹션 (About)
+     4. 관심분야 섹션 (Interests)
+     5. 포트폴리오 섹션 (Portfolio)
+     6. 푸터 (Footer)
+
+   커스터마이징이 처음이라면 guide.md 파일을 함께 읽어보세요!
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   0. 커스터마이징 변수
+   :root 안의 값만 바꾸면 사이트 전체 색상 / 글꼴이 한 번에 바뀝니다.
+   -------------------------------------------------------------------------- */
+:root {
+    --color-primary: #4f46e5;   /* 포인트 색상 (헤더 배경, 아이콘 등) */
+    --color-secondary: #fbbf24; /* 보조 색상 (강조, 밑줄 등) */
+    --color-bg: #ffffff;        /* 배경색 */
+    --color-text: #222222;      /* 기본 글자색 */
+    --color-muted: #666666;     /* 흐린 글자색 (설명 텍스트) */
+    --font-main: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; /* 기본 글꼴 */
+    --radius: 12px;              /* 카드/버튼 모서리 둥글기 */
+}
+
+
+/* --------------------------------------------------------------------------
+   1. 공통 설정 (Reset & 기본값)
+   -------------------------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+}
+
+.section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 24px;
+    border-left: 6px solid var(--color-primary);
+    padding-left: 12px;
+}
+
+
+/* --------------------------------------------------------------------------
+   2. 헤더 (Header)
+   -------------------------------------------------------------------------- */
+.site-header {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.profile-photo {
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    font-size: 48px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    margin: 0 auto 16px;
+}
+
+.name {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin-bottom: 24px;
+}
+
+.nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 4px;
+}
+
+.nav a:hover {
+    border-bottom-color: var(--color-secondary);
+}
+
+
+/* --------------------------------------------------------------------------
+   3. 소개 섹션 (About)
+   -------------------------------------------------------------------------- */
+.about-list li {
+    list-style: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.about-list .label {
+    display: inline-block;
+    width: 70px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+
+/* --------------------------------------------------------------------------
+   4. 관심분야 섹션 (Interests)
+   -------------------------------------------------------------------------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    text-align: center;
+    background-color: #f7f7fb;
+    border-radius: var(--radius);
+    padding: 24px 12px;
+    transition: transform 0.15s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card .icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 8px;
+}
+
+
+/* --------------------------------------------------------------------------
+   5. 포트폴리오 섹션 (Portfolio)
+   -------------------------------------------------------------------------- */
+.timeline li {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    padding: 12px 0;
+    border-left: 3px solid var(--color-secondary);
+    padding-left: 16px;
+    margin-bottom: 8px;
+}
+
+.timeline .date {
+    color: var(--color-muted);
+    min-width: 80px;
+    font-weight: bold;
+}
+
+
+/* --------------------------------------------------------------------------
+   6. 푸터 (Footer)
+   -------------------------------------------------------------------------- */
+.site-footer {
+    text-align: center;
+    background-color: #f2f2f2;
+    color: var(--color-muted);
+    padding: 32px 20px;
+    font-size: 0.9rem;
+}
+
+.site-footer p {
+    margin-bottom: 4px;
+}

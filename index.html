@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>홍길동 - 자기소개</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ① 헤더: 이름 + 한 줄 소개 -->
+    <header class="site-header" id="top">
+        <div class="profile-photo">🙂</div>
+        <h1 class="name">홍길동</h1>
+        <p class="tagline">웹디자인을 배우는 고등학생입니다 🌱</p>
+
+        <nav class="nav">
+            <a href="#about">소개</a>
+            <a href="#interests">관심분야</a>
+            <a href="#portfolio">활동 이력</a>
+            <a href="#contact">연락처</a>
+        </nav>
+    </header>
+
+    <!-- ② 소개: 학년 / 관심사 / 특기 -->
+    <section id="about" class="section about">
+        <h2>소개</h2>
+        <ul class="about-list">
+            <li><span class="label">학년</span> 고등학교 2학년</li>
+            <li><span class="label">관심사</span> 웹 디자인, 그래픽 디자인</li>
+            <li><span class="label">특기</span> 손그림, 포토샵 편집</li>
+        </ul>
+    </section>
+
+    <!-- ③ 관심분야: 아이콘(이모지) + 텍스트 카드 -->
+    <section id="interests" class="section interests">
+        <h2>관심분야</h2>
+        <div class="card-grid">
+            <div class="card">
+                <span class="icon">🎨</span>
+                <p>디자인</p>
+            </div>
+            <div class="card">
+                <span class="icon">💻</span>
+                <p>코딩</p>
+            </div>
+            <div class="card">
+                <span class="icon">📷</span>
+                <p>사진</p>
+            </div>
+            <div class="card">
+                <span class="icon">🎮</span>
+                <p>게임 기획</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ④ 포트폴리오 / 활동 이력 -->
+    <section id="portfolio" class="section portfolio">
+        <h2>활동 이력</h2>
+        <ul class="timeline">
+            <li>
+                <span class="date">2025.03</span>
+                <span class="content">교내 웹디자인 동아리 가입</span>
+            </li>
+            <li>
+                <span class="date">2025.09</span>
+                <span class="content">학교 축제 홍보 포스터 제작</span>
+            </li>
+            <li>
+                <span class="date">2026.05</span>
+                <span class="content">교내 코딩 대회 참가</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- ⑤ 푸터: 연락처 -->
+    <footer id="contact" class="site-footer">
+        <p>📧 example@school.hs.kr</p>
+        <p>📸 @my_insta_id</p>
+        <p>&copy; <span id="year"></span> 홍길동. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
